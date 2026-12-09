@@ -10,7 +10,7 @@ Changelog
     use spaces for formatting
 
 v0.13.2 (2026/12/09)
-----------
+--------------------
 Philip Loche, Henrik Stooß, Alexander Schlaich
 
 - Add Zenodo and arXiv badges, a ``CITATION.cff`` and citation instructions to the
