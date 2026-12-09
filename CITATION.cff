@@ -1,0 +1,78 @@
+cff-version: 1.2.0
+message: "If you use MAICoS in your work, please cite the paper below."
+type: software
+title: MAICoS
+abstract: >-
+  Molecular Analysis for Interfacial and Confined Systems: analysis of the structure and
+  dynamics of interfacial and confined fluids from molecular simulations.
+# Sorted alphabetically by family name. New authors are inserted at their
+# alphabetical position; keep in sync with AUTHORS.rst.
+authors:
+  - family-names: Agrawal
+    given-names: Adyant
+  - family-names: Becker
+    given-names: Maximilian
+  - family-names: Carlson
+    given-names: Shane
+  - family-names: Dutta
+    given-names: Anirban
+  - family-names: Fischer
+    given-names: Kira
+  - family-names: Grasselli
+    given-names: Federico
+  - family-names: Gravelle
+    given-names: Simon
+  - family-names: Jose
+    given-names: Francis
+  - family-names: Kappler
+    given-names: Julian
+  - family-names: Kleindienst
+    given-names: Lucas
+  - family-names: Legrand
+    given-names: Leo
+  - family-names: Loche
+    given-names: Philip
+    orcid: "https://orcid.org/0000-0002-9112-0010"
+  - family-names: Sauter
+    given-names: Marc
+  - family-names: Scalfi
+    given-names: Laura
+  - family-names: Schlaich
+    given-names: Alexander
+    orcid: "https://orcid.org/0000-0002-4250-363X"
+  - family-names: Schulz
+    given-names: Julius
+  - family-names: Stärk
+    given-names: Philipp
+    orcid: "https://orcid.org/0000-0003-2321-5517"
+  - family-names: Stooß
+    given-names: Henrik
+    orcid: "https://orcid.org/0000-0001-5450-267X"
+  - family-names: Toquer
+    given-names: Damien
+  - family-names: Velpuri
+    given-names: Srihas
+  - family-names: Wille
+    given-names: Dominik
+  - family-names: Wolde-Kidan
+    given-names: Amanuel
+doi: 10.5281/zenodo.23750001
+repository-code: "https://github.com/atomistic-lab/maicos"
+url: "https://maicos-analysis.org"
+license: GPL-3.0-or-later
+keywords:
+  - molecular dynamics
+  - interfaces
+  - confinement
+  - dielectric profiles
+  - MDAnalysis
+# TODO: fill in title, authors and arXiv ID once the preprint is public.
+preferred-citation:
+  type: article
+  title: "TODO"
+  authors:
+    - name: "TODO"
+  journal: "arXiv preprint"
+  year: 2026
+  doi: 10.48550/arXiv.XXXX.XXXXX
+  url: "https://arxiv.org/abs/XXXX.XXXXX"

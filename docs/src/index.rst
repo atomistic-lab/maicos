@@ -54,6 +54,13 @@ Developer documentation
 The :ref:`devdoc` helps you contributing to the code base or the documentation of
 MAICoS.
 
+Citing MAICoS
+-------------
+
+.. include:: ../../README.rst
+   :start-after: inclusion-readme-cite-start
+   :end-before: inclusion-readme-cite-end
+
 .. toctree::
    :hidden:
 
