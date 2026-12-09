@@ -138,8 +138,15 @@ If you use MAICoS for your work, please read and cite our preprint available on
 .. code-block:: bibtex
 
     @article{maicos,
-       title = {TODO},
-       author = {TODO},
+       title = {MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems},
+       author = {Stooß, Henrik
+          and Loche, Philip
+          and Agrawal, Adyant
+          and Becker, Maximilian R.
+          and Fischer, Kira
+          and Gravelle, Simon
+          and Stärk, Philipp
+          and Schlaich, Alexander},
        journal = {arXiv preprint},
        year = {2026},
        eprint = {XXXX.XXXXX},

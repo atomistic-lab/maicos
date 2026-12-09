@@ -67,12 +67,31 @@ keywords:
   - confinement
   - dielectric profiles
   - MDAnalysis
-# TODO: fill in title, authors and arXiv ID once the preprint is public.
+# TODO: fill in the arXiv ID once the preprint is public.
 preferred-citation:
   type: article
-  title: "TODO"
+  title: "MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems"
   authors:
-    - name: "TODO"
+    - family-names: Stooß
+      given-names: Henrik
+      orcid: "https://orcid.org/0000-0001-5450-267X"
+    - family-names: Loche
+      given-names: Philip
+      orcid: "https://orcid.org/0000-0002-9112-0010"
+    - family-names: Agrawal
+      given-names: Adyant
+    - family-names: Becker
+      given-names: Maximilian R.
+    - family-names: Fischer
+      given-names: Kira
+    - family-names: Gravelle
+      given-names: Simon
+    - family-names: Stärk
+      given-names: Philipp
+      orcid: "https://orcid.org/0000-0003-2321-5517"
+    - family-names: Schlaich
+      given-names: Alexander
+      orcid: "https://orcid.org/0000-0002-4250-363X"
   journal: "arXiv preprint"
   year: 2026
   doi: 10.48550/arXiv.XXXX.XXXXX
