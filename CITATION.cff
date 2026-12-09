@@ -5,9 +5,16 @@ title: MAICoS
 abstract: >-
   Molecular Analysis for Interfacial and Confined Systems: analysis of the structure and
   dynamics of interfacial and confined fluids from molecular simulations.
-# Sorted alphabetically by family name. New authors are inserted at their
-# alphabetical position; keep in sync with AUTHORS.rst.
+# Author order: Henrik Stooß, Philip Loche, then all other authors
+# alphabetically by family name, Alexander Schlaich last. Insert new authors at
+# their alphabetical position; keep in sync with AUTHORS.rst.
 authors:
+  - family-names: Stooß
+    given-names: Henrik
+    orcid: "https://orcid.org/0000-0001-5450-267X"
+  - family-names: Loche
+    given-names: Philip
+    orcid: "https://orcid.org/0000-0002-9112-0010"
   - family-names: Agrawal
     given-names: Adyant
   - family-names: Becker
@@ -30,24 +37,15 @@ authors:
     given-names: Lucas
   - family-names: Legrand
     given-names: Leo
-  - family-names: Loche
-    given-names: Philip
-    orcid: "https://orcid.org/0000-0002-9112-0010"
   - family-names: Sauter
     given-names: Marc
   - family-names: Scalfi
     given-names: Laura
-  - family-names: Schlaich
-    given-names: Alexander
-    orcid: "https://orcid.org/0000-0002-4250-363X"
   - family-names: Schulz
     given-names: Julius
   - family-names: Stärk
     given-names: Philipp
     orcid: "https://orcid.org/0000-0003-2321-5517"
-  - family-names: Stooß
-    given-names: Henrik
-    orcid: "https://orcid.org/0000-0001-5450-267X"
   - family-names: Toquer
     given-names: Damien
   - family-names: Velpuri
@@ -56,6 +54,9 @@ authors:
     given-names: Dominik
   - family-names: Wolde-Kidan
     given-names: Amanuel
+  - family-names: Schlaich
+    given-names: Alexander
+    orcid: "https://orcid.org/0000-0002-4250-363X"
 doi: 10.5281/zenodo.23750001
 repository-code: "https://github.com/atomistic-lab/maicos"
 url: "https://maicos-analysis.org"
