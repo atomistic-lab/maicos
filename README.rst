@@ -6,7 +6,7 @@ MAICoS
    :align: left
    :alt: MAICoS logo
 
-|tests| |codecov| |docs-stable| |docs-latest| |mdanalysis|
+|tests| |codecov| |docs-stable| |docs-latest| |mdanalysis| |arxiv| |zenodo|
 
 .. inclusion-readme-intro-start
 
@@ -127,6 +127,43 @@ Currently, MAICoS supports the following analysis modules (alphabetically):
 
 .. inclusion-marker-modules-end
 
+Reference
+=========
+
+.. inclusion-readme-cite-start
+
+If you use MAICoS for your work, please read and cite our preprint available on
+`arXiv`_.
+
+.. code-block:: bibtex
+
+    @article{maicos,
+       title = {MAICoS: A toolkit for the Molecular Analysis of Interfacial and Confined Systems},
+       author = {Stooß, Henrik
+          and Loche, Philip
+          and Agrawal, Adyant
+          and Becker, Maximilian R.
+          and Fischer, Kira
+          and Gravelle, Simon
+          and Stärk, Philipp
+          and Schlaich, Alexander},
+       journal = {arXiv preprint},
+       year = {2026},
+       eprint = {XXXX.XXXXX},
+       archivePrefix = {arXiv},
+       doi = {10.48550/arXiv.XXXX.XXXXX},
+       url = {https://arxiv.org/abs/XXXX.XXXXX},
+    }
+
+To refer to the exact version of MAICoS you used, cite that release's DOI as listed on
+`Zenodo`_. The DOI `10.5281/zenodo.23750001`_ always resolves to the latest release.
+
+.. _`arXiv`: https://arxiv.org/abs/XXXX.XXXXX
+.. _`Zenodo`: https://doi.org/10.5281/zenodo.23750001
+.. _`10.5281/zenodo.23750001`: https://doi.org/10.5281/zenodo.23750001
+
+.. inclusion-readme-cite-end
+
 Contributors
 ============
 
@@ -150,6 +187,14 @@ Thanks to all contributors who make **MAICoS** possible:
 .. |docs-latest| image:: https://img.shields.io/badge/📒_Documentation-latest-yellow.svg
    :alt: Documentation of latest unreleased version
    :target: `latest documentation`_
+
+.. |arxiv| image:: https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg
+   :alt: arXiv preprint
+   :target: https://arxiv.org/abs/XXXX.XXXXX
+
+.. |zenodo| image:: https://zenodo.org/badge/DOI/10.5281/zenodo.23750001.svg
+   :alt: Zenodo DOI
+   :target: https://doi.org/10.5281/zenodo.23750001
 
 .. |mdanalysis| image:: https://img.shields.io/badge/powered%20by-MDAnalysis-orange.svg?logoWidth=16&logo=data:image/x-icon;base64,AAABAAEAEBAAAAEAIAAoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJD+XwCY/fEAkf3uAJf97wGT/a+HfHaoiIWE7n9/f+6Hh4fvgICAjwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACT/yYAlP//AJ///wCg//8JjvOchXly1oaGhv+Ghob/j4+P/39/f3IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJH8aQCY/8wAkv2kfY+elJ6al/yVlZX7iIiI8H9/f7h/f38UAAAAAAAAAAAAAAAAAAAAAAAAAAB/f38egYF/noqAebF8gYaagnx3oFpUUtZpaWr/WFhY8zo6OmT///8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgICAn46Ojv+Hh4b/jouJ/4iGhfcAAADnAAAA/wAAAP8AAADIAAAAAwCj/zIAnf2VAJD/PAAAAAAAAAAAAAAAAICAgNGHh4f/gICA/4SEhP+Xl5f/AwMD/wAAAP8AAAD/AAAA/wAAAB8Aov9/ALr//wCS/Z0AAAAAAAAAAAAAAACBgYGOjo6O/4mJif+Pj4//iYmJ/wAAAOAAAAD+AAAA/wAAAP8AAABhAP7+FgCi/38Axf4fAAAAAAAAAAAAAAAAiIiID4GBgYKCgoKogoB+fYSEgZhgYGDZXl5e/m9vb/9ISEjpEBAQxw8AAFQAAAAAAAAANQAAADcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjo6Mb5iYmP+cnJz/jY2N95CQkO4pKSn/AAAA7gAAAP0AAAD7AAAAhgAAAAEAAAAAAAAAAACL/gsAkv2uAJX/QQAAAAB9fX3egoKC/4CAgP+NjY3/c3Nz+wAAAP8AAAD/AAAA/wAAAPUAAAAcAAAAAAAAAAAAnP4NAJL9rgCR/0YAAAAAfX19w4ODg/98fHz/i4uL/4qKivwAAAD/AAAA/wAAAP8AAAD1AAAAGwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALGxsVyqqqr/mpqa/6mpqf9KSUn/AAAA5QAAAPkAAAD5AAAAhQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADkUFBSuZ2dn/3V1df8uLi7bAAAATgBGfyQAAAA2AAAAMwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB0AAADoAAAA/wAAAP8AAAD/AAAAWgC3/2AAnv3eAJ/+dgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9AAAA/wAAAP8AAAD/AAAA/wAKDzEAnP3WAKn//wCS/OgAf/8MAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIQAAANwAAADtAAAA7QAAAMAAABUMAJn9gwCe/e0Aj/2LAP//AQAAAAAAAAAA
     :alt: Powered by MDAnalysis
