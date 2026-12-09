@@ -14,7 +14,7 @@ Unreleased
 Philip Loche, Henrik Stooß
 
 - Add Zenodo and arXiv badges, a ``CITATION.cff`` and citation instructions to the
-  README and the documentation
+  README and the documentation (#623)
 - Fix density normalization in PDFCylidner (#622)
 - Fix pair matching in PDFPlanar when ``g1`` has more particles than ``g2`` (#622)
 - Add support for Python 3.15
