@@ -8,7 +8,7 @@ Maintainers
 - `Alexander Schlaich`_
 - Henrik Stooß
 
-.. _Philip Loche: https://www.ph.nat.tum.de/en/ai4ms/team/philip-loche/
+.. _Philip Loche: https://www.ph.nat.tum.de/en/ai4ms/team/philip-loche
 .. _Alexander Schlaich:  https://tuhh.de/ipfm/people/schlaich
 
 Contributors

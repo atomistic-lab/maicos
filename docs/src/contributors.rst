@@ -18,7 +18,7 @@ Berlin by `Alexander Schlaich`_ and `Philip Loche`_, and is now mostly developed
 and maintained at the `Institute for Physics of functional Materials`_ (Hamburg University of Technology).
 
 .. _Roland Netz: https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-netz/index.html
-.. _Philip Loche: https://people.epfl.ch/philip.loche
+.. _Philip Loche: https://www.ph.nat.tum.de/en/ai4ms/team/philip-loche
 .. _Alexander Schlaich:  https://tuhh.de/ipfm/people/schlaich
 .. _Institute for Computational Physics: https://www.icp.uni-stuttgart.de/
 .. _EXC 2075: https://www.simtech.uni-stuttgart.de/exc/
