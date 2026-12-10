@@ -14,19 +14,7 @@ v0.13.2 (2026/12/09)
 Philip Loche, Henrik Stooß, Alexander Schlaich
 
 - Add Zenodo and arXiv badges, a ``CITATION.cff`` and citation instructions to the
-  README and the documentation (#623)
-- Fix density normalization in PDFCylinder (#622)
-- Fix pair matching in PDFPlanar when ``g1`` has more particles than ``g2`` (#622)
-- Include covariances between the radial observables in ``DielectricSphere`` (#620)
-- Fix number-normalized cylindrical profiles counting particles outside the
-  ``zmin``-``zmax`` range (#621)
-- Fix error calculation of number-normalized profiles (#621)
-- Add support for Python 3.15 (#619)
-
-v0.13.1 (2026/11/10)
---------------------
-Philip Loche, Henrik Stooß
-
+  README and
 - Update GitHub links to the renamed ``atomistic-lab`` organization and point the
   ``DielectricSpectrum`` removal message to the ``spectrumkit`` package (#617)
 - Fix trajectory being closed when a run is aborted (#614)
